@@ -2,4 +2,4 @@ requests
 openai
 python-dotenv
 prompt-toolkit
-csv
+schedule
